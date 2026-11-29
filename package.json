@@ -1,0 +1,12 @@
+{
+  "name": "android-spy-c2",
+  "version": "1.0.0",
+  "description": "C2 receiver for the Android spy kit",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^1^.19.2"
+  }
+}
